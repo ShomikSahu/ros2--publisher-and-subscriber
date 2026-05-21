@@ -1,9 +1,26 @@
+# Build artifacts
 build/
 install/
 log/
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
 .vscode/
 .idea/
-*.egg-info/
+
+# OS
 .DS_Store
+Thumbs.db
+
+# ROS
+*.pyc
+__pycache__/
